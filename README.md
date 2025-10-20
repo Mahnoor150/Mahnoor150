@@ -17,7 +17,7 @@
 - 💼 Currently working at **Bixisoft**  
 - 🌱 Learning **PHP**, **LAMP Stack**, and **WordPress**  
 - 💬 Ask me about **JavaScript, Laravel, MySQL, Node.js, and Web Development**  
-- ⚙️ I love solving problems and turning creative ideas into reality  
+- ⚙️ I love solving problems and turning creative ideas into reality.  
 
 ---
 
